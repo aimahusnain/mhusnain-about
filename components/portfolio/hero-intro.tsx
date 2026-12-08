@@ -28,16 +28,6 @@ export function HeroIntro() {
               </h1>
             </div>
           </div>
-
-          <p className="flex items-stretch self-start">
-            <span className="flex items-center bg-primary px-4 py-2 font-mono text-sm uppercase text-primary-foreground">
-              Founder of
-            </span>
-            <span className="flex items-center gap-2 border border-l-0 border-border px-4 py-2 font-display text-xl uppercase">
-              Devkins
-              <CodeXml aria-hidden="true" className="size-4 text-primary" />
-            </span>
-          </p>
         </div>
 
         <div className="flex min-w-0 flex-col gap-4">

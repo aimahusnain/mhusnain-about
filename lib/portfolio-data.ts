@@ -128,15 +128,7 @@ export const projects: Project[] = [
     tags: ['Next.js', 'React', 'Square', 'Tailwind CSS'],
   },
   {
-    title: 'K-Power Mobile App',
-    description:
-      'Cross-platform mobile application with Firebase backend and real-time features.',
-    image: '/images/projects/03-k-power-mobile-app.png',
-    alt: 'K-Power mobile app shown on three phone screens',
-    tags: ['Expo', 'React Native', 'Firebase'],
-  },
-  {
-    title: 'Hooka4u – VIPService4U',
+    title: 'Hooka4u',
     description:
       'Enterprise hookah lounge management platform featuring QR-code ordering, order tracking, menu and pricing management, sales monitoring, and user administration.',
     image: '/images/projects/04-hooka4u.png',
@@ -158,15 +150,7 @@ export const projects: Project[] = [
     image: '/images/projects/06-seating4u.png',
     alt: 'Seating4U interactive seating dashboard with tables and guest assignments',
     tags: ['Next.js', 'React', 'TypeScript', 'shadcn/ui'],
-  },
-  {
-    title: 'Car Wash Management',
-    description:
-      'AppSheet application for employees and administrators with centralized business data and operational management.',
-    image: '/images/projects/07-car-wash-management.png',
-    alt: 'Car wash management app table view for employees and administrators',
-    tags: ['AppSheet', 'Google Sheets', 'Automation'],
-  },
+  }
 ];
 
 
