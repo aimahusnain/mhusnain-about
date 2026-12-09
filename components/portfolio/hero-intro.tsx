@@ -41,7 +41,7 @@ export function HeroIntro() {
       </h2>
 
       <p className="max-w-xl font-mono text-sm leading-relaxed text-muted-foreground md:text-base">
-        Full-stack developer, automation expert and problem solver. I build modern websites, mobile apps,
+        Full-stack Web developer, Game developer and Mobile Apps developer. I build modern websites, mobile apps,
         automation systems and game experiences that help businesses grow.
       </p>
     </section>
